@@ -1,0 +1,193 @@
+/* === Page Base === */
+.room-page {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f9fafc;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* === Navbar === */
+.room-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 16px 48px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.room-logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.room-menu a {
+  margin: 0 16px;
+  text-decoration: none;
+  font-weight: 500;
+  color: #444;
+  transition: color 0.2s;
+}
+
+.room-menu a:hover {
+  color: #2563eb;
+}
+
+.room-menu a.active {
+  color: #2563eb;
+  border-bottom: 2px solid #2563eb;
+  padding-bottom: 3px;
+}
+
+.room-avatar {
+  width: 40px;
+  height: 40px;
+  background: #ccc;
+  border-radius: 50%;
+}
+
+/* === Main Layout === */
+.room-main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+  padding: 40px;
+}
+
+@media (max-width: 2000px) {
+  .main {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* === Resources Section === */
+.room-resources h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.room-resources p {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+.room-resource-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.resource-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: 0.2s ease;
+  cursor: pointer;
+}
+
+.resource-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.resource-card .icon {
+  color: #2563eb;
+  margin-bottom: 8px;
+}
+
+/* === Chatbot Section === */
+.room-chatbot {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.room-chatbot h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 16px;
+}
+
+/* Chat Window */
+.room-chat-window {
+  flex: 1;
+  overflow-y: auto;
+  background: #f5f6fa;
+  border-radius: 12px;
+  padding: 16px;
+  border: 1px solid #eee;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 400px;
+}
+
+.chat-message {
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.4;
+  max-width: 80%;
+  word-wrap: break-word;
+}
+
+.chat-message.bot {
+  background: #e0ecff;
+  color: #1e3a8a;
+  align-self: flex-start;
+}
+
+.chat-message.user {
+  background: #dcfce7;
+  color: #065f46;
+  align-self: flex-end;
+}
+
+/* Input Area */
+.room-chat-input {
+  display: flex;
+  gap: 10px;
+}
+
+.room-chat-input input {
+  flex: 1;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.room-chat-input input:focus {
+  border-color: #2563eb;
+}
+
+.room-chat-input button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.room-chat-input button:hover {
+  background: #1e40af;
+}
